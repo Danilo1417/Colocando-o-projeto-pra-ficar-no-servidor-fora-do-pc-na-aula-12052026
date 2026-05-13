@@ -1,0 +1,1 @@
+# Colocando-o-projeto-pra-ficar-no-servidor-fora-do-pc-na-aula-12052026
